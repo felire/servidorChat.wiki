@@ -35,7 +35,7 @@ Bajar un repositorio existente
 Subir un cambio
 
 	git add <nombre del archivo> || 	           -> Agrega el archivo al staging index
-	git add .                    ||                -> Agrega **todos **los cambios al staging index
+	git add .                    ||                -> Agrega **todos** los cambios al staging index
 	git commit -m "mensaje explicando los cambios" -> Confirma y prepara los cambios
 	git push -> Lo sube al repositorio remoto
 
